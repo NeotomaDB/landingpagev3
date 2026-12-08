@@ -28,7 +28,7 @@ async function findContacts(contactval) {
         const pattern = new RegExp(contactval.replace(/%/g, '.*'), 'i')
         ready.value = false
         processing.value = true
-        const res = await authedFetch('/v2.0/data/dbtables?table=contacts&count=false&limit=10000', {
+        const res = await authedFetch('/v2.0/data/dbtables?table=contacts&count=false&limit=20000', {
             method: 'GET',
             headers: { 'content-type': 'application/json' }
         })
